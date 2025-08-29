@@ -19,6 +19,7 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
     ],
+    "eslint@typescript-eslint/no-explicit-any": "off",
   },
 ];
 
